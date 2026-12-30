@@ -1,15 +1,33 @@
 # Nexora Software
 
-Sitio de mi empresa de software a la medida, enfocada en recursos humanos e inventario.
+**Consultoría y software a la medida para recursos humanos e inventario.**
 
-## Qué hacemos
-Revisamos cómo trabaja la empresa, encontramos qué la hace lenta y desarrollamos un sistema a su medida.
+Nexora Software es mi empresa. Ayudamos a otras empresas a cambiar sistemas lentos y hojas de Excel por software hecho según su forma de trabajar.
 
-## Qué incluye el sitio
-- Servicios y forma de trabajo
-- Preguntas frecuentes
-- Formulario para agendar un diagnóstico
+## Qué ofrecemos
+- **Recursos humanos:** expedientes, asistencias, vacaciones y prenómina.
+- **Inventario y almacén:** existencias, movimientos, códigos de barras y alertas.
+- **Automatización e inteligencia artificial:** herramientas para mejorar procesos y ventas.
 
-**Tecnologías:** React y Vite
+## Producto a la venta
+**[Nexora Systems RH](https://github.com/aldaircris26-design/nexora-systems-rh):** recursos humanos, nómina e inventario en un solo sistema, con demo disponible.
 
-**Estado:** en mejora continua. El código es privado.
+## Cómo trabajamos
+1. **Diagnóstico:** conocemos la operación y el sistema actual.
+2. **Diseño:** definimos procesos, pantallas y alcance.
+3. **Desarrollo por entregas:** construimos por módulos y mostramos avances.
+4. **Migración y capacitación:** pasamos la información y preparamos a los usuarios.
+5. **Soporte:** damos mantenimiento y agregamos mejoras.
+
+## Para quién es
+Distribuidoras, tiendas, ferreterías, refaccionarias, restaurantes, clínicas, farmacias y manufactura ligera.
+
+## El sitio web
+Presenta los servicios, la forma de trabajo y las preguntas frecuentes, y tiene un formulario para agendar un diagnóstico.
+
+**Tecnologías:** React, Vite, PHP y MySQL
+
+## Estado
+En mejora continua. El código es privado.
+
+**Contacto:** aldair.cris26@gmail.com | Morelia, Michoacán, México
