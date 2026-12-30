@@ -4,6 +4,8 @@
 
 Nexora Software es mi empresa. Ayudamos a otras empresas a cambiar sistemas lentos y hojas de Excel por software hecho según su forma de trabajar.
 
+**Ver la página:** https://nexora-software-alpha.vercel.app
+
 ## Qué ofrecemos
 - **Recursos humanos:** expedientes, asistencias, vacaciones y prenómina.
 - **Inventario y almacén:** existencias, movimientos, códigos de barras y alertas.
@@ -25,7 +27,7 @@ Distribuidoras, tiendas, ferreterías, refaccionarias, restaurantes, clínicas, 
 ## El sitio web
 Presenta los servicios, la forma de trabajo y las preguntas frecuentes, y tiene un formulario para agendar un diagnóstico.
 
-**Tecnologías:** React, Vite, PHP y MySQL
+**Tecnologías:** React y Vite
 
 ## Estado
 En mejora continua. El código es privado.
